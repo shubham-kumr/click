@@ -25,6 +25,9 @@ Unreleased
   used. Use an option instead. {pr}`3924`
 
 - Drop support for Python 3.10. {pr}`3920` {pr}`3921`
+-   The error hint for an option with `show_envvar=True` includes the
+    environment variable derived from `auto_envvar_prefix`, the same one the
+    help page shows, instead of leaving it out. {issue}`3914`
 
 - Remove deprecated classes and functions: {pr}`3929`
 
